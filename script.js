@@ -7,7 +7,8 @@ const users = [
     { id: 2, name: "Sam Shaw", email: "sam@collin.com" },
     { id: 3, name: "Tristan Mathieson", email: "tristan@collin.com" },
     { id: 4, name: "Jayla Craddock", email: "jayla@collin.com" },
-    { id: 5, name: "Jose Lugo", email: "jose@collin.com" }
+    { id: 5, name: "Jose Lugo", email: "jose@collin.com" },
+    { id: 6, name: "Jack Hagan", email: "jack@collin.com" }
 ];
 
 const tableBody = document.querySelector("#userTable tbody");
